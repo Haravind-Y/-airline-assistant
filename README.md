@@ -101,6 +101,16 @@ python app.py
 
 The Gradio interface will launch locally, allowing you to interact with FlightAI.
 
+## 📸 Screenshots
+
+### Chatbot Interface
+
+![FlightAI Chatbot](screenshots/chatbot-interface.png)
+
+### Flight Price Lookup
+
+![FlightAI Price Lookup](screenshots/price-lookup.png)
+
 ## 📌 Current Limitations
 
 - Flight ticket prices are stored in a local SQLite database and are sample prices for demonstration purposes.
